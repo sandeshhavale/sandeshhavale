@@ -1,4 +1,4 @@
-# Hi, I'm Sandesh Hawale 
+# Hi, I'm Sandesh Havale 
 
 AI Engineer focused on Generative AI, LLM applications, RAG systems, and AI agents.
 
